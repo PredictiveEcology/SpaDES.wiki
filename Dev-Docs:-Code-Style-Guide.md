@@ -13,15 +13,17 @@ We have tried to stick as much as possible to using consistent code styles when 
 - Use `.R` as the file extension.
 - If files need to be run in a specific sequence, use a number prefix
 
-        # good
-        plotting-functions.R
-        0-prepare-workspace.R
-        1-load-data.R
-        2-run-analysis.R
-        
-        # bad
-        PLOT_functions.r
-        a.r
+    ```r
+    # good
+    plotting-functions.R
+    0-prepare-workspace.R
+    1-load-data.R
+    2-run-analysis.R
+    
+    # bad
+    PLOT_functions.r
+    a.r
+    ```
 
 #### Object names
 
@@ -32,13 +34,15 @@ We have tried to stick as much as possible to using consistent code styles when 
 - Do not use periods nor underscores.
 - Use `TRUE` and `FALSE` instead of `T` and `F`.
 
-        # good
-        beetleSurvival
-        findArea()
-        
-        # bad
-        mean.vals
-        to_extract_mean_raster_value_and_prob_cross_pathway_roads()
+    ```r
+	# good
+	beetleSurvival
+	findArea()
+	
+	# bad
+	mean.vals
+	to_extract_mean_raster_value_and_prob_cross_pathway_roads()
+    ```
 
 ### Syntax
 
