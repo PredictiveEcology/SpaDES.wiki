@@ -1,1 +1,0 @@
-Often, we will have existing modules available, either via the SpaDES-modules repository or other sources.
