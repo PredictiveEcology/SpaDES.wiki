@@ -24,11 +24,19 @@ Load the `SpaDES` package in your R session using `library(SpaDES)`.
 
 ## Using pre-existing modules
 
-1. Browse modules at https://github.com/PredictiveEcology/SpaDES-modules
-2. Download modules for use:
+1. Browse modules locally:
+
+    ```r
+    openModules("/path/to/my/modules") # opens all modules in a directory
+    openModules("/path/to/my/modules", "moduleName") # opens only the named module
+    ```
+
+2. Browse modules at https://github.com/PredictiveEcology/SpaDES-modules
+3. Download modules for use:
 
     ```r
     downloadModule("moduleName", path = "/path/to/my/modules")
+    openModules("/path/to/my/modules", "moduleName")
     ```
 
 ## Creating new modules
