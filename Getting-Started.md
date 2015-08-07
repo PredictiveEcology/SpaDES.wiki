@@ -24,7 +24,7 @@ Load the `SpaDES` package in your R session using `library(SpaDES)`.
 
 ## Using pre-existing modules
 
-1. Browse modules locally:
+1. Browse locally available modules:
 
     ```r
     openModules("/path/to/my/modules") # opens all modules in a directory
