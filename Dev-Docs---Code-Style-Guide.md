@@ -68,7 +68,6 @@ We have tried to stick as much as possible to using consistent code styles when 
 #### Assignment
 
 - Use `<-` instead of `=`.
-- Can use `assignGlobal` and related functions to access objects in `.GlobalEnv`
 
 ### Organization
 
