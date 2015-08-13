@@ -46,3 +46,29 @@ Load the `SpaDES` package in your R session using `library(SpaDES)`.
     ```r
     newModule("moduleName", path = "/path/to/my/modules")
     ```
+
+## Module development checklist
+
+### Metadata
+
+- [ ] are module metadata fully and correctly specified (module description, authorship and citation info, parameters and inputs/outputs, etc.)?
+- [ ] `citation` should specify how to cite the module, or if published, the paper that describes the module.
+- [ ] module object dependencies: use `moduleDiagram` and `objectDiagram` to confirm how data objects are passed among modules.
+
+### Event types
+
+- [ ] are all event types defined in `doEvent`?
+- [ ] use `sim$function(sim)` to access event functions
+- [ ] use `sim$object` to access simulation data objects
+- [ ] use *e.g.*, `sim[[globals(sim)$objectName]]` to access variable-named objects
+
+### Event functions
+
+- [ ] use unique function names to reduce the risk of another module overwriting your functions. *E.g.*, use `moduleNameFunction()` instead of `function()`.
+- [ ] using `sim$function` notation is not required for the definition of event functions
+
+### Documentation, etc.
+
+- [ ] have you provided useful (meaningful) documentation in the module's `.Rmd` file and `README`?
+- [ ] have you built (`knit`ted) the `.Rmd` file to generate a `.pdf` or `.html` version?
+- [ ] have you specified the terms under which your module code can be reused and/or modified? Add a license!
