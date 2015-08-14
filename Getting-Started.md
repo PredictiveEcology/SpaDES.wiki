@@ -5,13 +5,19 @@
 
 # Installation
 
-1. Install the `SpaDES` package:
+1. Install the `SpaDES` package via CRAN:
 
     ```r
-    install.packages("devtools")
-    devtools::install_github("PredictiveEcology/SpaDES")
+    install.packages("SpaDES")
     ```
 
+Since SpaDES is still a package in the early stages of maturity, the development branch on github may contain useful bugfixes that are not in the CRAN version. To install this development version:
+
+    ```r
+    library("devtools")
+    install_github("PredictiveEcology/SpaDES", ref="development")
+    ```
+    
 2. Install the optional `fastshp` package. This requires OS development tools (e.g., [Rtools](https://cran.r-project.org/bin/windows/Rtools/) for Windows).
 
     ```r
