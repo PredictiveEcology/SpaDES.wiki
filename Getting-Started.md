@@ -11,7 +11,7 @@
     install.packages("SpaDES")
     ```
 
-Since SpaDES is still a package in the early stages of maturity, the development branch on github may contain useful bugfixes that are not in the CRAN version. To install this development version:
+Since `SpaDES` is still a package in the early stages of maturity, the development branch on GitHub may contain useful bug fixes that are not in the CRAN version. To install this development version:
 
     ```r
     library("devtools")
@@ -53,12 +53,13 @@ Load the `SpaDES` package in your R session using `library(SpaDES)`.
     ```r
     newModule("moduleName", path = "/path/to/my/modules")
     ```
-Note: on Windows there is currently a bug in RStudio that it doesn't know what editor to open with `file.edit` is called (which is what moduleName does). This will return an error:
+Note: on Windows there is currently a bug in RStudio that it doesn't know what editor to open when `file.edit` is called (which is what `newModule` does). This will return an error:
 
     ```r
     Error in editor(file = file, title = title) : 
     argument "name" is missing, with no default 
     ```
+
 You can just browse to the file and open it manually.
 
 ## Module development checklist
@@ -87,8 +88,7 @@ You can just browse to the file and open it manually.
 - [ ] have you built (`knit`ted) the `.Rmd` file to generate a `.pdf` or `.html` version?
 - [ ] have you specified the terms under which your module code can be reused and/or modified? Add a license!
 
-
-### Strategies for module development
+## Strategies for module development
 
 #### Speed considerations
 
@@ -107,20 +107,22 @@ Since modules will often have to run many, many times because of replication, th
 #### Other best practices
 
 - [ ] Don't write modules that depend internally on other modules. Instead, pass data via the `inputObjects` and `outputObjects` in the metadata. This means avoid scheduling one event in module A from module B, if possible.
-- [ ] Use existing modules on SpaDES-Modules github site
+- [ ] Use existing modules from the SpaDES-Modules repository (https://github.com/PredictiveEcology/SpaDES-modules) using `downloadModule()`.
 
 #### Types of modules
 
-Modules are generic. The only components that must exist are the metadata and the init event. This means that many, many types of modules can be written. As we slowly build a SpaDES ecosystem of modules designed to be used and re-used, we can consider writing our entire work flow -- raw data, data wrangling, data analysis, calibration of simulation model, simulation, output analysis, decision support -- all in one chain. We can cache everything along the way, so that if something must run again, but its inputs are identical to a previous run, then it can just read from disk.
-
+Modules are generic.
+The only components that must exist are the metadata and the `init` event. This means that many, many types of modules can be written.
+As we slowly build a SpaDES ecosystem of modules designed to be used and re-used, we can consider writing our entire work flow -- raw data, data wrangling, data analysis, calibration of simulation model, simulation, output analysis, decision support -- all in one chain.
+We can cache everything along the way, so that if something must run again, but its inputs are identical to a previous run, then it can just read from disk.
 
 This is an evolving list of types of modules that would be useful to have in this "re-use" cycle:
 
   - dynamic forecasting
     
       - "classical" simulation models
-      - netLogo type models
-      - SELES type models
+      - netLogo-type models
+      - SELES-type models
       - time is a component of the model
 
   - static forecasting
