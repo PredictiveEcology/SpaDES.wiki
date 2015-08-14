@@ -46,6 +46,13 @@ Load the `SpaDES` package in your R session using `library(SpaDES)`.
     ```r
     newModule("moduleName", path = "/path/to/my/modules")
     ```
+Note: on Windows there is currently a bug in RStudio that it doesn't know what editor to open with `file.edit` is called (which is what moduleName does). This will return an error:
+
+    ```r
+    Error in editor(file = file, title = title) : 
+    argument "name" is missing, with no default 
+    ```
+You can just browse to the file and open it manually.
 
 ## Module development checklist
 
