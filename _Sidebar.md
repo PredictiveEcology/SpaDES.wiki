@@ -7,7 +7,7 @@
 #### Working with `SpaDES`
 
 - [Help and package vignettes](Help-Vignettes)
-- [Getting started](Getting-Started)
+- [Getting started](Getting-Started-Guide)
 
 #### Contributing
 
