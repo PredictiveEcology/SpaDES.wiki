@@ -91,7 +91,8 @@ Since modules will often have to run many, many times because of replication, th
     - Matrices and vectors are fast. 
     - Avoid loops.
     
-- [ ] Don't write modules that depend internally on other modules. Pass data via the `inputObjects` and `outputObjects` in the metadata. This means avoid scheduling one event in module A from module B, if possible.
+- [ ] Don't write modules that depend internally on other modules. Instead, pass data via the `inputObjects` and `outputObjects` in the metadata. This means avoid scheduling one event in module A from module B, if possible.
 - [ ] Use `memoise` or `cache` package to cache functions for speed. We will soon be pushing out ways and examples to do this easily for functions within a module.
 - [ ] For computationally intensive functions, consider writing them in C++, via the `Rcpp` package.
 - [ ] For large (out of RAM) situations, use `ff` or `bigMemory`. Sometimes, these can be done seamlessly inside functions using the `getOption("spades.lowMemory")`, where two alternatives a provided, one "in Memory" the other "on disk". See "if (lowMemory)" code block about 20 lines from start of `spread` function for one way to do this with `ff`.
+- [ ] Use existing modules on SpaDES-Modules github site
