@@ -32,6 +32,7 @@ Load the `SpaDES` package in your R session using `library(SpaDES)`.
     ```
 
 2. Browse modules at https://github.com/PredictiveEcology/SpaDES-modules
+
 3. Download modules for use:
 
     ```r
@@ -106,17 +107,28 @@ Since modules will often have to run many, many times because of replication, th
 
 Modules are generic. The only components that must exist are the metadata and the init event. This means that many, many types of modules can be written. As we slowly build a SpaDES ecosystem of modules designed to be used and re-used, we can consider writing our entire work flow -- raw data, data wrangling, data analysis, calibration of simulation model, simulation, output analysis, decision support -- all in one chain. We can cache everything along the way, so that if something must run again, but its inputs are identical to a previous run, then it can just read from disk.
 
+
 This is an evolving list of types of modules that would be useful to have in this "re-use" cycle:
 
   - dynamic forecasting
     
       - "classical" simulation models
       - netLogo type models
+      - SELES type models
       - time is a component of the model
 
   - static forecasting
   
       - e.g., predict methods from statistical outputs
+      
+  - agent based models
+  
+      - animals, plants
+      - processes, such as fire
+      
+  - raster models
+  
+      - e.g., forest succession, cellular automata
       
   - statistical
   
@@ -149,3 +161,5 @@ This is an evolving list of types of modules that would be useful to have in thi
       
   - quality scanning - e.g., from external databases
   
+
+Current modules on the SpaDES-modules repository (see above) include simple versions of dynamic forecasting (Forest Succession, fireSpreadLcc, forestAge), GIS (cropReprojectLccAge), translators (LccToBeaconsReclassify), 
