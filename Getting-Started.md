@@ -83,6 +83,8 @@ You can just browse to the file and open it manually.
 
 ### Strategies for module development
 
+#### Speed considerations
+
 Since modules will often have to run many, many times because of replication, there are a few strategies that should be followed:
 
 - [ ] Always write fast code. This means use `data.table` or `dplyr` for data and data wrangling. 
@@ -91,8 +93,59 @@ Since modules will often have to run many, many times because of replication, th
     - Matrices and vectors are fast. 
     - Avoid loops.
     
-- [ ] Don't write modules that depend internally on other modules. Instead, pass data via the `inputObjects` and `outputObjects` in the metadata. This means avoid scheduling one event in module A from module B, if possible.
-- [ ] Use `memoise` or `cache` package to cache functions for speed. We will soon be pushing out ways and examples to do this easily for functions within a module.
+- [ ] Use `memoise` or `archivist` package to cache functions for speed. We will soon be pushing out ways and examples to do this easily for functions within a module.
 - [ ] For computationally intensive functions, consider writing them in C++, via the `Rcpp` package.
 - [ ] For large (out of RAM) situations, use `ff` or `bigMemory`. Sometimes, these can be done seamlessly inside functions using the `getOption("spades.lowMemory")`, where two alternatives a provided, one "in Memory" the other "on disk". See "if (lowMemory)" code block about 20 lines from start of `spread` function for one way to do this with `ff`.
+
+#### Other best practices
+
+- [ ] Don't write modules that depend internally on other modules. Instead, pass data via the `inputObjects` and `outputObjects` in the metadata. This means avoid scheduling one event in module A from module B, if possible.
 - [ ] Use existing modules on SpaDES-Modules github site
+
+#### Types of modules - Evolving list
+
+Modules are generic. The only components that must exist are the metadata and the init event. This means that many, many types of modules can be written. As we slowly build a SpaDES ecosystem of modules designed to be used and re-used, we can consider writing our entire work flow -- raw data, data wrangling, data analysis, calibration of simulation model, simulation, output analysis, decision support -- all in one chain. We can cache everything along the way, so that if something must run again, but its inputs are identical to a previous run, then it can just read from disk.
+
+This is an evolving list of types of modules that would be useful to have in this "re-use" cycle:
+
+  - dynamic forecasting
+    
+      - "classical" simulation models
+      - netLogo type models
+      - time is a component of the model
+
+  - static forecasting
+  
+      - e.g., predict methods from statistical outputs
+      
+  - statistical
+  
+      - Bayesian
+      
+  - calibration and optimization
+  
+      - taking outputs from other modules and rescheduling those other modules again, iterating through a heuristic optimization
+      
+  - translators
+  
+      - from one data type to another to allow two different modules to talk
+      
+  - GIS
+  
+      - reprojection, crop, mask etc.
+      
+  - data manipulation
+      
+      - simplifying, joining etc.
+      - interpolators
+  
+  - output analysis
+  
+      - e.g., takes time series of rasters and visualizes them
+      
+  - data fetching
+  
+      - modules that go to specific web resources (e.g., Dryad etc.)
+      
+  - quality scanning - e.g., from external databases
+  
