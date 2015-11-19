@@ -48,7 +48,7 @@ We have tried to stick as much as possible to using consistent code styles when 
 
 #### Spacing
 
-- Use spaces around operators (*e.g.*, `+`, `-`, `=`, `<-`). One exception: do not use spaces around `=` when assigning an argument to a function.
+- Use spaces around operators (*e.g.*, `+`, `-`, `=`, `<-`).
 - Don't use spaces around `:`, `::`, and `:::`. (Should this also apply to `:=` in `data.table`?)
 - Spacing can be used to improve alignment/readability.
 
