@@ -11,4 +11,4 @@
 
 #### Contributing
 
-- [Coding Style](Dev-Docs---Code-Style-Guide)
+- [CONTRIBUTING](https://github.com/PredictiveEcology/SpaDES/blob/development/CONTRIBUTING.md)
