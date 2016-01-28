@@ -11,7 +11,7 @@
     install.packages("SpaDES")
     ```
 
-Since `SpaDES` is still a package in the early stages of maturity, the development branch on GitHub may contain useful bug fixes that are not in the CRAN version. To install this development version:
+    Since `SpaDES` is still a package in the early stages of maturity, the development branch on GitHub may contain useful bug fixes that are not in the CRAN version. To install this development version:
 
     ```r
     library("devtools")
@@ -53,14 +53,17 @@ Load the `SpaDES` package in your R session using `library(SpaDES)`.
     ```r
     newModule("moduleName", path = "/path/to/my/modules")
     ```
-Note: on Windows there is currently a bug in RStudio that it doesn't know what editor to open when `file.edit` is called (which is what `newModule` does). This will return an error:
+    
+    Note: on Windows there is currently a bug in RStudio that it doesn't know what editor to open when `file.edit` is called (which is what `newModule` does). This will return an error:
 
     ```r
     Error in editor(file = file, title = title) : 
     argument "name" is missing, with no default 
     ```
 
-You can just browse to the file and open it manually.
+    You can just browse to the file and open it manually.
+
+2. Read the [modules vignette](spades.predictiveecology.org/vignettes/ii-modules.html) for more details.
 
 ## Module development checklist
 
