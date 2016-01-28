@@ -1,6 +1,6 @@
 # Prerequisites
 
-1. Install [R (version >=3.1.0)](https://cran.rstudio.com/).
+1. Install [R (version >=3.2.2)](https://cran.rstudio.com/).
 2. (optional) Install [Rstudio](http://www.rstudio.com/products/rstudio/download).
 
 # Installation
@@ -42,7 +42,7 @@ Load the `SpaDES` package in your R session using `library(SpaDES)`.
 3. Download modules for use:
 
     ```r
-    downloadModule("moduleName", path = "/path/to/my/modules")
+    downloadModule("moduleName", path = "/path/to/my/modules", data = TRUE)
     openModules("/path/to/my/modules", "moduleName")
     ```
 
