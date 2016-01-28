@@ -76,7 +76,7 @@ If you are the author/developer of a module, simply do the following:
         # do stuff for this event
         sim <- sim$moduleNameSummarize(sim)
 
-        # schedule the next eventstatistics can be calculated
+        # schedule the next event
         sim <- scheduleEvent(sim, time(sim) + params(sim)$moduleName$summaryInterval,
                              "moduleName", "summarize", .last())
       }
