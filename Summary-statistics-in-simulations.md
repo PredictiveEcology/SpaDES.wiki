@@ -110,6 +110,7 @@ If you are the author/developer of a module, simply do the following:
 
     moduleNameSummarize <- function(sim) {
       sim$meanForestAge[sim$meanForestAgeIndex] <- cellStats(sim$forestAge, "mean")
+      sim$meanForestAgeIndex <- sim$meanForestAgeIndex + 1L
 
       # you could Plot the summary here or create a new 'summaryPlot' event
       df <- data.frame(year = 1:length(sim$meanForestAge), meanAge = sim$meanForestAge)
