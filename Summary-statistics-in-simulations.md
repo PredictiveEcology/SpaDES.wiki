@@ -35,7 +35,7 @@ Although custom statistics functions can be used with `cellStats()`, extra care 
 
 If you are the author/developer of a module, simply do the following:
 
-1. Add a new module parameter and output to the module metadata.
+1. **Add a new module parameter and output to the module metadata.**
 
     Add a new parameter, `summaryInterval`, which defines how often the summary statistics will be calculated.
     Remember, that this interval is based on the time unit of the module, so for a module with `timeunit = "year"` summary events can be scheduled annually by setting `summaryInterval` to `1`.
@@ -57,7 +57,7 @@ If you are the author/developer of a module, simply do the following:
     ))
     ```
 
-2. Add a 'summarize' event.
+2. **Add a 'summarize' event.**
 
     Define a new event type and make sure it is scheduled during 'init'.
     The 'summarize' event will call the new module function `moduleNameSummarize()` which we will define below.
@@ -88,7 +88,7 @@ If you are the author/developer of a module, simply do the following:
     Note: the exact name of the 'summarize' event isn't important, as long as it meaningfully conveys what is happening during the event.
     Because we want to make sure that all other events for a particular time are run before the summary statistic is calculated, we are setting the 'summarize' event priority high using `.last()` (note that 'save' and 'plot' priorities are typically set even higher using `.last()+1` or `.last()+2`).
 
-3. Add an new event function that calculates the statistic(s) of interest.
+3. **Add an new event function that calculates the statistic(s) of interest.**
 
     The 'init' event should also be updated to a) initialize the object which will store the values calculated during the 'summarize' event, and b) create an index object to be used internally to keep track of which element of the statistic vector to update each interval.
     It's important to pre-allocate the statistic vector to improve code performance.
@@ -119,7 +119,7 @@ If you are the author/developer of a module, simply do the following:
     }
     ```
 
-4. Update your module's `reqdPkgs` field in the metadata if you are using additional packages.
+4. **Update your module's `reqdPkgs` field in the metadata if you are using additional packages.**
 
 ### Summary statistics for a module not developed by you
 
