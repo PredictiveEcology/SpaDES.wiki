@@ -8,6 +8,7 @@
 
 - [Help and package vignettes](Help-Vignettes)
 - [Getting started](Getting-Started-Guide)
+- [Frequently asked questions](FAQs)
 
 #### Contributing
 
