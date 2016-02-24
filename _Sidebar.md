@@ -9,6 +9,7 @@
 - [Help and package vignettes](Help-Vignettes)
 - [Getting started](Getting-Started-Guide)
 - [Frequently asked questions](FAQs)
+- [SpaDES Users Group](https://groups.google.com/forum/#!forum/spades-users)
 
 #### Contributing
 
