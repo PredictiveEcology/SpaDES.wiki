@@ -18,7 +18,7 @@
     install_github("PredictiveEcology/SpaDES", ref="development")
     ```
     
-2. Install the optional `fastshp` package. This requires OS development tools (e.g., [Rtools](https://cran.r-project.org/bin/windows/Rtools/) for Windows).
+2. Using the instructions above, `devtools::install_github()` will automatically try to install the optional `fastshp` package. This additional package requires OS development tools (e.g., [Rtools](https://cran.r-project.org/bin/windows/Rtools/) for Windows). If the above installation doesn't work for you, be sure to install the necessary development tools before reinstalling the package.
 
     ```r
     install.packages("fastshp", repos="http://rforge.net", type="source")
@@ -156,19 +156,19 @@ This is an evolving list of types of modules that would be useful to have in thi
   - GIS
   
       - reprojection, crop, mask etc.
+
+  - data fetching
+  
+      - modules that go to specific web resources (e.g., Dryad etc.)
       
   - data manipulation
-      
+  
       - simplifying, joining etc.
       - interpolators
   
   - output analysis
   
       - e.g., takes time series of rasters and visualizes them
-      
-  - data fetching
-  
-      - modules that go to specific web resources (e.g., Dryad etc.)
       
   - quality scanning - e.g., from external databases
   
