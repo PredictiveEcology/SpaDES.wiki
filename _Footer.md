@@ -1,1 +1,1 @@
-Copyright &copy; 2015 Her Majesty the Queen in Right of Canada, as represented by the Minister of Natural Resources Canada
+Copyright &copy; 2016 Her Majesty the Queen in Right of Canada, as represented by the Minister of Natural Resources Canada
