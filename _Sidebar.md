@@ -18,8 +18,7 @@
 
 #### [Workshops](http://predictiveecology.org/2016/08/09/SpaDES-workshops.html)
 
-- Workshop 1 - Sept 14-16, 2016
-- Workshop 2 - Dec 7-9, 2016
+- [Workshop 1 - Sept 14-16, 2016](http://predictiveecology.org/2016/08/09/SpaDES-workshops.html)
+- [Workshop 2 - Dec 7-9, 2016](http://predictiveecology.org/2016/08/09/SpaDES-workshops.html)
 
 
-Coming
