@@ -91,6 +91,18 @@ Load the `SpaDES` package in your R session using `library(SpaDES)`.
 - [ ] have you built (`knit`ted) the `.Rmd` file to generate a `.pdf` or `.html` version?
 - [ ] have you specified the terms under which your module code can be reused and/or modified? Add a license!
 
+### Data
+
+- [ ] verify that data you wish to include with your module are saved in `data/`
+- [ ] verify that external data sources are included in the `sourceURL` metadata field
+- [ ] verify that any additional data preparation/transformation steps used in `.inputObjects` are correct
+- [ ] write `CHECKSUMS.txt` file for all data using `checksums(..., write = TRUE)`
+
+### Distributing your module
+
+- [ ] where will your module code/data be hosted?
+- [ ] test `downloadModule` and `downloadData` from a temp dir to ensure your module can be downloaded correctly by others
+
 ## Strategies for module development
 
 #### Speed considerations
