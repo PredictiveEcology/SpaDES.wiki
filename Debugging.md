@@ -1,6 +1,6 @@
 ## Debugging
 
-1. Traceback and error inspector
+1. R/Rsudio traceback and error inspector
 
 2. `spades(mySim, debug = TRUE)`
 
