@@ -8,6 +8,7 @@
 
 - [Help and package vignettes](Help-Vignettes)
 - [Getting started](Getting-Started-Guide)
+- [Debugging](Debugging)
 - [Frequently asked questions](FAQs)
 - [SpaDES Users Group](https://groups.google.com/d/forum/spades-users)
 
