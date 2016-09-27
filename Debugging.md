@@ -2,11 +2,19 @@
 
 See [debugging with RStudio](https://support.rstudio.com/hc/en-us/articles/205612627-Debugging-with-RStudio).
 
-## `spades(mySim, debug = TRUE)`
+## Simulation debugging
+
+```r
+spades(mySim, debug = TRUE)
+```
 
 By default shows you the scheduled and completed event lists.
-Can also pass character for a simList accessor function, *e.g.*, `spades(mySim, debug = 'objects')`
+Can also pass character for a simList accessor function, *e.g.*,
 
-## Insert a `browser()` call in your module
+```r
+spades(mySim, debug = 'objects')
+```
 
-Allows you to step through your module code.
+## Debugging a module
+
+Insert a `browser()` call in your module, which allows you to step through your module code.
