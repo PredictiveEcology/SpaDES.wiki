@@ -33,8 +33,8 @@ Load the `SpaDES` package in your R session using `library(SpaDES)`.
 1. Browse locally available modules:
 
     ```r
-    openModules("/path/to/my/modules") # opens all modules in a directory
-    openModules("/path/to/my/modules", "moduleName") # opens only the named module
+    openModules(path = "/path/to/my/modules") # opens all modules in a directory
+    openModules("moduleName", "/path/to/my/modules") # opens only the named module
     ```
 
 2. Browse modules at https://github.com/PredictiveEcology/SpaDES-modules
@@ -43,7 +43,7 @@ Load the `SpaDES` package in your R session using `library(SpaDES)`.
 
     ```r
     downloadModule("moduleName", path = "/path/to/my/modules", data = TRUE)
-    openModules("/path/to/my/modules", "moduleName")
+    openModules("moduleName", "/path/to/my/modules")
     ```
 
 ## Creating new modules
@@ -53,15 +53,6 @@ Load the `SpaDES` package in your R session using `library(SpaDES)`.
     ```r
     newModule("moduleName", path = "/path/to/my/modules")
     ```
-    
-    Note: on Windows there is currently a bug in RStudio that it doesn't know what editor to open when `file.edit` is called (which is what `newModule` does). This will return an error:
-
-    ```r
-    Error in editor(file = file, title = title) : 
-    argument "name" is missing, with no default 
-    ```
-
-    You can just browse to the file and open it manually.
 
 2. Read the [modules vignette](spades.predictiveecology.org/vignettes/ii-modules.html) for more details.
 
@@ -70,25 +61,22 @@ Load the `SpaDES` package in your R session using `library(SpaDES)`.
 ### Metadata
 
 - [ ] are module metadata fully and correctly specified (module description, authorship and citation info, parameters and inputs/outputs, etc.)?
-- [ ] `citation` should specify how to cite the module, or if published, the paper that describes the module.
+- [ ] citation should specify how to cite the module, or if published, the paper that describes the module.
 - [ ] module object dependencies: use `moduleDiagram` and `objectDiagram` to confirm how data objects are passed among modules.
 
-### Event types
+### Events
 
-- [ ] are all event types defined in `doEvent`?
+- [ ] are all event types defined in doEvent?
 - [ ] use `sim$function(sim)` to access event functions
-- [ ] use `sim$object` to access simulation data objects
+- [ ] `use sim$object` to access simulation data objects
 - [ ] use *e.g.*, `sim[[globals(sim)$objectName]]` to access variable-named objects
-
-### Event functions
-
 - [ ] use unique function names to reduce the risk of another module overwriting your functions. *E.g.*, use `moduleNameFunction()` instead of `function()`.
 - [ ] using `sim$function` notation is not required for the definition of event functions
 
-### Documentation, etc.
+### Documentation
 
 - [ ] have you provided useful (meaningful) documentation in the module's `.Rmd` file and `README`?
-- [ ] have you built (`knit`ted) the `.Rmd` file to generate a `.pdf` or `.html` version?
+- [ ] have you built (knitted) the `.Rmd` file to generate a `.pdf` or `.html` version?
 - [ ] have you specified the terms under which your module code can be reused and/or modified? Add a license!
 
 ### Data
