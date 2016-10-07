@@ -71,6 +71,8 @@ options(spades.modulePath = 'path/to/my/modules')
     openModules("moduleName", "/path/to/my/modules")
     ```
 
+    If no path is specified, modules and data will be downloaded and saved in the location returned by `getOption('spades.modulePath')`. See [above](#set-your-default-working-directories) to change this default location.
+
 ## Creating new modules
 
 1. Create an empty module template:
