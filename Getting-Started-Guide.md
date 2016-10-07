@@ -26,7 +26,32 @@
 
 # Getting Started with `SpaDES`
 
-Load the `SpaDES` package in your R session using `library(SpaDES)`.
+Attach the `SpaDES` package in your R session using:
+
+```r
+library(SpaDES)
+```
+
+## Set your default working directories
+
+Simulations make use of several working directories:
+
+1. an inputs directory, `inputPath`, where `SpaDES` looks to find simulation inputs;
+2. an outputs directory, `outputPath`, where simulation outputs are saved;
+3. a cache directory, `cachePath`, where simulation outputs are cached;
+4. a modules directory, `modulePath`, where modules and their data are downloaded and saved.
+
+Unless otherwise specified during `simInit` (by passing a `paths` argument), the default working directories are set via options.
+Unless these options are changed by the user, the temporary locations are used.
+
+To configure the location of these working directories:
+
+```r
+options(spades.inputPath = 'path/to/my/inputs')
+options(spades.outputPath = 'path/to/my/outputs')
+options(spades.cachePath = 'path/to/my/cache')
+options(spades.modulePath = 'path/to/my/modules')
+```
 
 ## Using pre-existing modules
 
