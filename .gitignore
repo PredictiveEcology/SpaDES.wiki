@@ -3,3 +3,4 @@
 .RData
 *.rmd
 *.Rmd
+*.html

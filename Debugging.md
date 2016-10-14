@@ -1,4 +1,4 @@
-# 04 Debugging with `SpaDES`
+# Debugging with `SpaDES`
 Eliot J. B. McIntire  
 `r format(Sys.Date(), format = "%B %d %Y")`  
 
