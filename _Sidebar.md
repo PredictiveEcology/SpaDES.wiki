@@ -17,9 +17,9 @@
 - [CONTRIBUTING](https://github.com/PredictiveEcology/SpaDES/blob/development/CONTRIBUTING.md)
 - [Style Guide](Dev-Docs---Code-Style-Guide)
 
-#### [Workshops](http://predictiveecology.org/2016/08/09/SpaDES-workshops.html)
+#### [Workshops](http://rpubs.com/PredictiveEcology/SpaDES-Intro-Outline)
 
-- [Workshop 1 - Sept 14-16, 2016](http://predictiveecology.org/2016/08/09/SpaDES-workshops.html)
-- [Workshop 2 - Dec 7-9, 2016](http://predictiveecology.org/2016/08/09/SpaDES-workshops.html)
+- [Workshop 1 - Sept 14-16, 2016](http://rpubs.com/PredictiveEcology/SpaDES-Intro-Outline)
+- [Workshop 2 - Dec 7-9, 2016](http://rpubs.com/PredictiveEcology/SpaDES-Intro-Outline)
 
 
