@@ -1,6 +1,6 @@
 # Debugging with `SpaDES`
 Eliot J. B. McIntire  
-`r format(Sys.Date(), format = "%B %d %Y")`  
+October 14, 2016  
 
 Debugging in R and SpaDES can work in several ways. These include the core of R and RStudio tools, as well as several options that are SpaDES specific.
 
