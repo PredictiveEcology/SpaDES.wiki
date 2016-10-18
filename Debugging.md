@@ -2,7 +2,8 @@
 Eliot J. B. McIntire  
 October 14, 2016  
 
-Debugging in R and SpaDES can work in several ways. These include the core of R and RStudio tools, as well as several options that are SpaDES specific.
+Debugging in R and `SpaDES` can work in several ways.
+These include the core of R and RStudio tools, as well as several options that are `SpaDES` specific.
 
 ### Built-in R and RStudio default traceback and error inspector.  
   
@@ -15,7 +16,8 @@ Currently, this can take several values, specifically, logical, character, list 
 
 #### `debug = TRUE`
 
-This will output to the console some current event details as it is executing. This is relatively fast and has little impact on simulation speed.
+This will output to the console some current event details as it is executing.
+This is relatively fast and has little impact on simulation speed.
 
 ```r
 spades(mySim, debug = TRUE)
@@ -62,7 +64,9 @@ spades(mySim, debug = "wolfAlps")
 
 ### Manually placing `browser()`
 
-Insert a `browser()` call anywhere in your module, which allows you to step through your module code. See `?browser` for more on this. This allows the user to enter directly into the module code as it is running.
+Insert a `browser()` call anywhere in your module, which allows you to step through your module code.
+See `?browser` for more on this.
+This allows the user to enter directly into the module code as it is running.
 You must rerun the `simInit( )` call for R to know about the `browser()`.
 
 ```r
