@@ -19,7 +19,7 @@
 
 #### [Workshops](http://rpubs.com/PredictiveEcology/SpaDES-Intro-Outline)
 
-- [Workshop 1 - Sept 14-16, 2016](http://rpubs.com/PredictiveEcology/SpaDES-Intro-Outline)
+- [Workshop 1 - Sept 14-16, 2016](http://rpubs.com/PredictiveEcology/Archives-Sept16-Outline)
 - [Workshop 2 - Dec 7-9, 2016](http://rpubs.com/PredictiveEcology/SpaDES-Intro-Outline)
 
 
