@@ -19,7 +19,7 @@
 
 #### Upcoming workshops
 
-- [Workshop 2 - Dec 7-9, 2016](http://rpubs.com/PredictiveEcology/SpaDES-Intro-Outline)
+- [Workshop 2 - Dec 7-9, 2016](http://rpubs.com/PredictiveEcology/SpaDES-Intro-Course-Outline)
 
 #### Past workshops
 
