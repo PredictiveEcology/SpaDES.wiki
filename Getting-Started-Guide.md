@@ -47,6 +47,13 @@ Unless these options are changed by the user, the temporary locations are used.
 To configure the location of these working directories:
 
 ```r
+## use 'setPaths' to quickly set all paths
+setPaths() ## set all paths to defaults
+setPaths(inputPath = 'path/to/my/inputs') ## set custom inputPath; all others set to defaults
+setPaths(inputPath = 'path/to/my/inputs', outputPath = 'path/to/my/outputs',
+         cachePath = 'path/to/my/cache', modulePath = 'path/to/my/modules') ## set all paths custom
+
+## or set the options directly
 options(spades.inputPath = 'path/to/my/inputs')
 options(spades.outputPath = 'path/to/my/outputs')
 options(spades.cachePath = 'path/to/my/cache')
