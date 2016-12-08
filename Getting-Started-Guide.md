@@ -131,7 +131,7 @@ options(spades.modulePath = 'path/to/my/modules')
 
 Since modules will often have to run many, many times because of replication, there are a few strategies that should be followed:
 
-- [ ] Always write fast code. This means use `data.table` or `dplyr` for data and data wrangling. 
+- [ ] Always write fast code. This likely means using `data.table` (usually fastest) or `dplyr` (not quite as fast) for data and data wrangling. 
 
     - Avoid `data.frame` if possible. 
     - Matrices and vectors are fast. 
@@ -148,9 +148,10 @@ Since modules will often have to run many, many times because of replication, th
 
 #### Types of modules
 
-Modules are generic.
-The only components that must exist are the metadata and the `init` event. This means that many, many types of modules can be written.
-As we slowly build a SpaDES ecosystem of modules designed to be used and re-used, we can consider writing our entire work flow -- raw data, data wrangling, data analysis, calibration of simulation model, simulation, output analysis, decision support -- all in one chain.
+The concept of a "module" can be very broadly defined, *i.e.*, what a particular module does can vary widely.
+The only components that must exist are the metadata and the `init` event. 
+This means that many, many types of modules can be written.
+As we slowly build a `SpaDES` ecosystem of modules designed to be used and re-used, we can consider writing our entire work flow -- raw data, data wrangling, data analysis, calibration of simulation model, simulation, output analysis, decision support -- all in one chain.
 We can cache everything along the way, so that if something must run again, but its inputs are identical to a previous run, then it can just read from disk.
 
 This is an evolving list of types of modules that would be useful to have in this "re-use" cycle:
