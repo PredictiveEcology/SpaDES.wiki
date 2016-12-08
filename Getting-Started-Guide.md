@@ -159,13 +159,13 @@ This is an evolving list of types of modules that would be useful to have in thi
   - dynamic forecasting
     
       - "classical" simulation models
-      - netLogo-type models
+      - NetLogo-type models
       - SELES-type models
       - time is a component of the model
 
   - static forecasting
   
-      - e.g., predict methods from statistical outputs
+      - *e.g.*, predict methods from statistical outputs
       
   - agent based models
   
