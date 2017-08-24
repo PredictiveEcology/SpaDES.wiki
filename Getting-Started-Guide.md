@@ -1,6 +1,6 @@
 # Prerequisites
 
-1. Install [R (version >=3.2.2)](https://cran.rstudio.com/).
+1. Install [R (version >=3.3.2)](https://cran.rstudio.com/).
 2. (optional) Install [Rstudio](http://www.rstudio.com/products/rstudio/download).
 
 # Installation
@@ -18,10 +18,10 @@
     install_github("PredictiveEcology/SpaDES", ref = "development")
     ```
     
-2. Using the instructions above, `devtools::install_github()` will automatically try to install the optional `fastshp` package. This additional package requires OS development tools (e.g., [Rtools](https://cran.r-project.org/bin/windows/Rtools/) for Windows). If the above installation doesn't work for you, be sure to install the necessary development tools before reinstalling the package.
+2. Using the instructions above, `devtools::install_github()` will automatically try to install the optional `fastshp` package. This additional package requires OS development tools (*e.g.*, [Rtools](https://cran.r-project.org/bin/windows/Rtools/) for Windows). If the above installation doesn't work for you, be sure to install the necessary development tools before reinstalling the package.
 
     ```r
-    install.packages("fastshp", repos = "http://rforge.net", type = "source")
+    install.packages("fastshp", repos = "https://rforge.net", type = "source")
     ```
 
 # Getting Started with `SpaDES`
