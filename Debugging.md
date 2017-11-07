@@ -15,19 +15,8 @@ These include the core of R and RStudio tools, as well as several options that a
 Insert a `browser()` call anywhere in your module, which allows you to step through your module code.
 See `?browser` for more on this.
 This allows the user to enter directly into the module code as it is running.
-You must rerun the `simInit( )` call for R to know about the `browser()`.
+After inserting a `browser()` call, remember to save the R script and rerun the `simInit( )` call so that R knows about the `browser()` call that has been added.
 
-```r
-mySim <- simInit()
-spades(mySim, debug = "wolfAlps")
-
-# Then use keyboard shortcuts:
-#  n for next line
-#  s for step into a function
-#  Enter for repeat previous keyboard shortcut
-```
-
-**This approach is useful during `simInit()` and `spades()` calls.**
 
 ### Simulation debugging using the `debug` argument
 
@@ -39,7 +28,7 @@ Currently, this can take several values, specifically, logical, character, list 
 #### `debug = TRUE`
 
 This will output to the console some current event details as it is executing.
-This is relatively fast and has little impact on simulation speed.
+This is relatively fast and has little impact on simulation speed. This can be helpful when trying to identify *where* in the bug is located in the simulaion event chain.
 
 ```r
 spades(mySim, debug = TRUE)
