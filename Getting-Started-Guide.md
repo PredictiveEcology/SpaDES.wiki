@@ -47,17 +47,24 @@ Unless these options are changed by the user, the temporary locations are used.
 To configure the location of these working directories:
 
 ```r
-## use 'setPaths' to quickly set all paths
+## use 'setPaths' to quickly set all paths to a default location
 setPaths() ## set all paths to defaults
+
+## alternatively, custom paths can be set as arguments to 'setPaths'
 setPaths(inputPath = 'path/to/my/inputs') ## set custom inputPath; all others set to defaults
 setPaths(inputPath = 'path/to/my/inputs', outputPath = 'path/to/my/outputs',
          cachePath = 'path/to/my/cache', modulePath = 'path/to/my/modules') ## set all paths custom
 
-## or set the options directly
+## or by chaging the global options directly
 options(spades.inputPath = 'path/to/my/inputs')
 options(spades.outputPath = 'path/to/my/outputs')
 options(spades.cachePath = 'path/to/my/cache')
 options(spades.modulePath = 'path/to/my/modules')
+```
+
+Remember that once custom paths are set by the user, calling `setPaths` will reset the the directories to default. So if custom set paths have to be called, use
+```r
+myinputPaths <- getPaths()$inputPath
 ```
 
 ## Using pre-existing modules
