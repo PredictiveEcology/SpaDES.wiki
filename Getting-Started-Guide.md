@@ -1,6 +1,6 @@
 # Prerequisites
 
-1. Install [R (version >=3.3.2)](https://cran.rstudio.com/).
+1. Install [R (version >=3.3.3)](https://cran.rstudio.com/).
 2. (optional) Install [Rstudio](http://www.rstudio.com/products/rstudio/download).
 
 # Installation
