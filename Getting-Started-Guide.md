@@ -86,6 +86,8 @@ myinputPaths <- getPaths()$inputPath
     ```
 
     If no path is specified, modules and data will be downloaded and saved in the location returned by `getOption('spades.modulePath')`. See [above](#set-your-default-working-directories) to change this default location.
+    
+    Try the [LCC2005 module tutorial](https://github.com/PredictiveEcology/SpaDES-modules/blob/master/modules/LCC2005/LCC2005.Rmd) to see SpaDES at work.
 
 ## Creating new modules
 
