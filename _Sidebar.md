@@ -8,6 +8,7 @@
 
 - [Help and package vignettes](Help-Vignettes)
 - [Getting started](Getting-Started-Guide)
+- [Try me!](https://github.com/PredictiveEcology/SpaDES-modules/blob/master/modules/LCC2005/LCC2005.Rmd)
 - [Debugging](Debugging)
 - [Frequently asked questions](FAQs)
 - [SpaDES Users Group](https://groups.google.com/d/forum/spades-users)
