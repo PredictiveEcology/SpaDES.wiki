@@ -21,9 +21,10 @@
 #### Upcoming workshops
 
 (All Tentative -- as of Dec 15, 2017)
-Feb 7-9, 2018 -- Pacific Forestry Centre, Victoria, BC
-Feb 14-15, 2018 -- Yellowknife, Northwest Territories
-May 2, 2018 -- CEF Symposium, Quebec City, Quebec
+
+- Feb 7-9, 2018 -- Pacific Forestry Centre, Victoria, BC
+- Feb 14-15, 2018 -- Yellowknife, Northwest Territories
+- May 2, 2018 -- CEF Symposium, Quebec City, Quebec
 
 #### Past workshops
 
