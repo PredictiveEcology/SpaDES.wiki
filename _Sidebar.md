@@ -3,6 +3,7 @@
 - [SpaDES home page](http://spades.predictiveecology.org)
 - [SpaDES modules repository](https://github.com/PredictiveEcology/SpaDES-modules)
 - [SpaDES wiki](Home)
+- [SpaDES for dummies](https://github.com/CeresBarros/SpaDES4Dummies)
 
 #### Working with `SpaDES`
 
