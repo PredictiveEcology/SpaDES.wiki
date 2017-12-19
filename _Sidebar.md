@@ -3,12 +3,12 @@
 - [SpaDES home page](http://spades.predictiveecology.org)
 - [SpaDES modules repository](https://github.com/PredictiveEcology/SpaDES-modules)
 - [SpaDES wiki](Home)
-- [SpaDES for dummies](https://github.com/CeresBarros/SpaDES4Dummies)
 
 #### Working with `SpaDES`
 
 - [Help and package vignettes](Help-Vignettes)
 - [Getting started](Getting-Started-Guide)
+- [SpaDES 4 dummies](https://github.com/CeresBarros/SpaDES4Dummies)
 - [Try me!](https://github.com/PredictiveEcology/SpaDES-modules/blob/master/modules/LCC2005/LCC2005.Rmd)
 - [Debugging](Debugging)
 - [Frequently asked questions](FAQs)
