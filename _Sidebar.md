@@ -9,6 +9,7 @@
 - [Help and package vignettes](Help-Vignettes)
 - [Getting started](Getting-Started-Guide)
 - [Debugging](Debugging)
+- [Caching](https://cran.r-project.org/web/packages/SpaDES/vignettes/iii-cache.html)
 - [Frequently asked questions](FAQs)
 - [SpaDES Users Group](https://groups.google.com/d/forum/spades-users)
 
@@ -17,9 +18,9 @@
 - [CONTRIBUTING](https://github.com/PredictiveEcology/SpaDES/blob/development/CONTRIBUTING.md)
 - [Style Guide](Dev-Docs---Code-Style-Guide)
 
-#### [Workshops](http://rpubs.com/PredictiveEcology/SpaDES-Intro-Outline)
+#### [Workshops](Workshops)
 
-- [Workshop 1 - Sept 14-16, 2016](http://rpubs.com/PredictiveEcology/SpaDES-Intro-Outline)
-- [Workshop 2 - Dec 7-9, 2016](http://rpubs.com/PredictiveEcology/SpaDES-Intro-Outline)
+Several upcoming![Workshops]
+
 
 
