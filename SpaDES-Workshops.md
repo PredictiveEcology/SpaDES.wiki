@@ -9,15 +9,15 @@ We are currently working on 3 types of workshops:
 
 ### Introduction 
 
-- (tentative) Feb 12, 2018 - am - Pacific Forestry Centre 
+- (tentative) Feb 6, 2018 - am - Pacific Forestry Centre 
 
 ### Advanced Intro 
 
-- (tentative) Feb 12, 2018 - am - Pacific Forestry Centre 
+- (tentative) Feb 6, 2018 - am - Pacific Forestry Centre 
 
 ### Developers
 
-- (tentative) [Feb 12-14, 2018 - Pacific Forestry Centre](http://rpubs.com/PredictiveEcology/SpaDES-Intro-Course-Outline) 
+- (tentative) [Feb 6-8, 2018 - Pacific Forestry Centre](http://rpubs.com/PredictiveEcology/SpaDES-Intro-Course-Outline) 
 
 
 ## Past workshops

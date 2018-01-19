@@ -22,6 +22,6 @@
 
 #### [SpaDES-Workshops](SpaDES-Workshops)
 
-**[Several upcoming!](SpaDES-Workshops)**
+**[Several upcoming!](SpaDES-Workshops#upcoming-workshops)**
 
 
