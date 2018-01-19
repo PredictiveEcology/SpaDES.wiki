@@ -1,5 +1,3 @@
-# SpaDES workshops
-
 We are currently working on 3 types of workshops:
 
 - **Intro** - 3 hours - This is a high level intro for scientists, managers, policy makers, decision makers
