@@ -1,6 +1,6 @@
 # Prerequisites
 
-1. Install [R (version >=3.2.2)](https://cran.rstudio.com/).
+1. Install [R (version >=3.3.3)](https://cran.rstudio.com/).
 2. (optional) Install [Rstudio](http://www.rstudio.com/products/rstudio/download).
 
 # Installation
@@ -18,10 +18,10 @@
     install_github("PredictiveEcology/SpaDES", ref = "development")
     ```
     
-2. Using the instructions above, `devtools::install_github()` will automatically try to install the optional `fastshp` package. This additional package requires OS development tools (e.g., [Rtools](https://cran.r-project.org/bin/windows/Rtools/) for Windows). If the above installation doesn't work for you, be sure to install the necessary development tools before reinstalling the package.
+2. Using the instructions above, `devtools::install_github()` will automatically try to install the optional `fastshp` package. This additional package requires OS development tools (*e.g.*, [Rtools](https://cran.r-project.org/bin/windows/Rtools/) for Windows). If the above installation doesn't work for you, be sure to install the necessary development tools before reinstalling the package.
 
     ```r
-    install.packages("fastshp", repos = "http://rforge.net", type = "source")
+    install.packages("fastshp", repos = "https://rforge.net", type = "source")
     ```
 
 # Getting Started with `SpaDES`
@@ -47,10 +47,24 @@ Unless these options are changed by the user, the temporary locations are used.
 To configure the location of these working directories:
 
 ```r
+## use 'setPaths' to quickly set all paths to a default location
+setPaths() ## set all paths to defaults
+
+## alternatively, custom paths can be set as arguments to 'setPaths'
+setPaths(inputPath = 'path/to/my/inputs') ## set custom inputPath; all others set to defaults
+setPaths(inputPath = 'path/to/my/inputs', outputPath = 'path/to/my/outputs',
+         cachePath = 'path/to/my/cache', modulePath = 'path/to/my/modules') ## set all paths custom
+
+## or by chaging the global options directly
 options(spades.inputPath = 'path/to/my/inputs')
 options(spades.outputPath = 'path/to/my/outputs')
 options(spades.cachePath = 'path/to/my/cache')
 options(spades.modulePath = 'path/to/my/modules')
+```
+
+Remember that once custom paths are set by the user, calling `setPaths` will reset the the directories to default. So if custom set paths have to be called, use
+```r
+myinputPaths <- getPaths()$inputPath
 ```
 
 ## Using pre-existing modules
@@ -72,6 +86,8 @@ options(spades.modulePath = 'path/to/my/modules')
     ```
 
     If no path is specified, modules and data will be downloaded and saved in the location returned by `getOption('spades.modulePath')`. See [above](#set-your-default-working-directories) to change this default location.
+    
+    Try the [LCC2005 module tutorial](https://github.com/PredictiveEcology/SpaDES-modules/blob/master/modules/LCC2005/LCC2005.Rmd) to see SpaDES at work.
 
 ## Creating new modules
 
@@ -124,7 +140,7 @@ options(spades.modulePath = 'path/to/my/modules')
 
 Since modules will often have to run many, many times because of replication, there are a few strategies that should be followed:
 
-- [ ] Always write fast code. This means use `data.table` or `dplyr` for data and data wrangling. 
+- [ ] Always write fast code. This likely means using `data.table` (usually fastest) or `dplyr` (not quite as fast) for data and data wrangling. 
 
     - Avoid `data.frame` if possible. 
     - Matrices and vectors are fast. 
@@ -141,9 +157,10 @@ Since modules will often have to run many, many times because of replication, th
 
 #### Types of modules
 
-Modules are generic.
-The only components that must exist are the metadata and the `init` event. This means that many, many types of modules can be written.
-As we slowly build a SpaDES ecosystem of modules designed to be used and re-used, we can consider writing our entire work flow -- raw data, data wrangling, data analysis, calibration of simulation model, simulation, output analysis, decision support -- all in one chain.
+The concept of a "module" can be very broadly defined, *i.e.*, what a particular module does can vary widely.
+The only components that must exist are the metadata and the `init` event. 
+This means that many, many types of modules can be written.
+As we slowly build a `SpaDES` ecosystem of modules designed to be used and re-used, we can consider writing our entire work flow -- raw data, data wrangling, data analysis, calibration of simulation model, simulation, output analysis, decision support -- all in one chain.
 We can cache everything along the way, so that if something must run again, but its inputs are identical to a previous run, then it can just read from disk.
 
 This is an evolving list of types of modules that would be useful to have in this "re-use" cycle:
@@ -151,13 +168,13 @@ This is an evolving list of types of modules that would be useful to have in thi
   - dynamic forecasting
     
       - "classical" simulation models
-      - netLogo-type models
+      - NetLogo-type models
       - SELES-type models
       - time is a component of the model
 
   - static forecasting
   
-      - e.g., predict methods from statistical outputs
+      - *e.g.*, predict methods from statistical outputs
       
   - agent based models
   
