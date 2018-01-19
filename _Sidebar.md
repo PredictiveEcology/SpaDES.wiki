@@ -22,6 +22,6 @@
 
 #### [Workshops](Workshops)
 
-**Several upcoming![Workshops]**
+**[Several upcoming!](Workshops)**
 
 
