@@ -20,6 +20,14 @@
 - [CONTRIBUTING](https://github.com/PredictiveEcology/SpaDES/blob/development/CONTRIBUTING.md)
 - [Style Guide](Dev-Docs---Code-Style-Guide)
 
+#### Completed projects
+
+- [Wolves recolonizing the Italian Alps](http://htmlpreview.github.io/?https://github.com/PredictiveEcology/SpaDES-modules/blob/master/modules/wolfAlps/wolfAlps.html) - This is a rewrite in `SpaDES` of Marucco & McIntire 2010.
+
+#### Demonstration apps (works in progress)
+
+[**LandWeb Demonstration App**](http://landweb.predictiveecology.org/Demo/)
+
 #### [SpaDES-Workshops](SpaDES-Workshops)
 
 **[Several upcoming!](SpaDES-Workshops#upcoming-workshops)**
