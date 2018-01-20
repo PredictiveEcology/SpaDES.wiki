@@ -13,7 +13,7 @@ We are currently working on 3 types of workshops:
 
 ### Advanced Intro 
 
-- (tentative) Feb 6, 2018 - am - Pacific Forestry Centre 
+- (tentative) Feb 6, 2018 - pm - Pacific Forestry Centre 
 
 ### Developers
 
