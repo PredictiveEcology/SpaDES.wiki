@@ -54,15 +54,14 @@ This will be evaluated by the R interpreter, inside a context where there access
 spades(mySim, debug = "paste0('Time: ', time(sim), ', Number of Events so far: ', NROW(completed(sim)))")
 ```
 
-#### `debug = moduleName`
+#### `debug = moduleName` or `debug = eventType`
 
-If your module contains the line:
+The code will enter into a browser (i.e., break into the code) allowing interactive work every time that module or event is called.
+Furthermore, with clever use of the interactive tools in Rstudio in the debugger mode (e.g., you can advance one line at a time, or enter into deeper functions, etc.), or just using the key shortcuts (see `?browser`). 
 
-    if (debug) {print(paste0('Event type is: ', eventType)); browser()} 
-  
-as the first line in your `doEvent.moduleName` function definition, then setting the debug argument to the module name will cause a break in the code inside the doEvent function.
-This can be very effective for seeing how the doEvent file is being executed.
-With clever use of the interactive tools in Rstudio in the debugger mode, or just using the key shortcuts (see `?browser`), the debugger can go into subsequent functions.
+Example: spades(mySim, debug = "caribouModule") # module debugging -- will do all events within the "caribouModule"
+Example: spades(mySim, debug = "init")  # event debugging -- will do all modules with an "init" event
+
 
 ```r
 spades(mySim, debug = "wolfAlps")
