@@ -15,7 +15,7 @@ If you are interested in being put on the email list for this or future courses,
 
 ### Advanced Intro 
 
-- (tentative) Feb 6, 2018 - am - Pacific Forestry Centre 
+- (tentative) Feb 6, 2018 - pm - Pacific Forestry Centre 
 
 ### Developers
 
