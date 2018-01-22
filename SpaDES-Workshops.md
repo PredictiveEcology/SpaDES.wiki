@@ -7,6 +7,8 @@ We are currently working on 3 types of workshops:
 
 ## Upcoming workshops
 
+If you are interested in being put on the email list for this or future courses, please email to eliot.mcintire at canada.ca
+
 ### Introduction 
 
 - (tentative) Feb 6, 2018 - am - Pacific Forestry Centre 
