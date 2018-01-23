@@ -11,15 +11,15 @@ If you are interested in being put on the email list for this or future courses,
 
 ### Introduction 
 
-- (tentative) Feb 6, 2018 - am - Pacific Forestry Centre 
+- (tentative) Feb 7, 2018 - am - Pacific Forestry Centre 
 
 ### Advanced Intro 
 
-- (tentative) Feb 6, 2018 - pm - Pacific Forestry Centre 
+- (tentative) Feb 7, 2018 - pm - Pacific Forestry Centre 
 
 ### Developers
 
-- (tentative) [Feb 6-8, 2018 - Pacific Forestry Centre](http://rpubs.com/PredictiveEcology/SpaDES-Intro-Course-Outline) 
+- (tentative) Feb 7-9, 2018 - Pacific Forestry Centre - [Previous workshop content -- will be changed for upcoming workshop](http://rpubs.com/PredictiveEcology/SpaDES-Intro-Course-Outline) 
 
 
 ## Past workshops
