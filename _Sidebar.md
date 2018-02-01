@@ -24,7 +24,7 @@
 
 - [Wolves recolonizing the Italian Alps](http://htmlpreview.github.io/?https://github.com/PredictiveEcology/SpaDES-modules/blob/master/modules/wolfAlps/wolfAlps.html) - This is a rewrite in `SpaDES` of Marucco & McIntire 2010.
 
-#### Demonstration apps (works in progress)
+#### Demonstration apps
 
 [**LandWeb Demonstration App**](http://landweb.predictiveecology.org/Demo/)
 
