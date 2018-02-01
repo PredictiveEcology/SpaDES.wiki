@@ -16,7 +16,7 @@ We have organized a set of sessions, back to back, starting from the most “gen
 
 **Location**
 
-*Pacific Forestry Centre  -- Rooms TBA*
+*Pacific Forestry Centre  -- Dilbert Hall*
 
 **WebEx**:
 For those who can’t be here in person, we will use WebEx with phone (The best for this is connect to the web page first, then let the web page dial you by clicking on Audio):
