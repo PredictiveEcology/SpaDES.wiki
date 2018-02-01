@@ -5,10 +5,18 @@
 
 # Installation
 
-1. Install the `SpaDES` package via CRAN:
+1. Update package versions and install the `SpaDES` package via CRAN:
 
     ```r
-    install.packages("SpaDES")
+    # If you have any of our packages or their dependencies, please update them first
+    # Get latest versions of key SpaDES packages from CRAN
+    dependencies <- tools::package_dependencies("SpaDES", recursive = TRUE)
+    
+    # Update any versions of the dependencies of those packages
+    update.packages(oldPkgs = unlist(dependencies), ask = FALSE) 
+    
+    # install the latest version of the SpaDES packages
+    install.packages("SpaDES") 
     ```
 
     Since `SpaDES` is still a package in the early stages of maturity, the development branch on GitHub may contain useful bug fixes that are not in the CRAN version. To install this development version:
@@ -110,11 +118,10 @@ myinputPaths <- getPaths()$inputPath
 ### Events
 
 - [ ] are all event types defined in doEvent?
-- [ ] use `sim$function(sim)` to access event functions
-- [ ] `use sim$object` to access simulation data objects
+- [ ] use `function(sim)` to access event functions from within a module: functions calls are correctly namespaced (i.e., it looks first inside the functions built in the module)
+- [ ] use `sim$object` to access and make "global" data objects, shared among events and modules
+- [ ] use `sim$<moduleName>$object to access and make module-specific functions, not intended to be shared with other modules
 - [ ] use *e.g.*, `sim[[globals(sim)$objectName]]` to access variable-named objects
-- [ ] use unique function names to reduce the risk of another module overwriting your functions. *E.g.*, use `moduleNameFunction()` instead of `function()`.
-- [ ] using `sim$function` notation is not required for the definition of event functions
 
 ### Documentation
 
@@ -124,14 +131,14 @@ myinputPaths <- getPaths()$inputPath
 
 ### Data
 
-- [ ] verify that data you wish to include with your module are saved in `data/`
+- [ ] we suggest that data you wish to include with your module are saved in `data/`; this makes modules more easily shareable with other people. Access those data with `dataPath(sim)`
 - [ ] verify that external data sources are included in the `sourceURL` metadata field
-- [ ] verify that any additional data preparation/transformation steps used in `.inputObjects` are correct
+- [ ] verify that any additional data preparation/transformation steps used in `.inputObjects` are correct; `SpaDES.tools::prepInputs(  )` may be very useful
 - [ ] write `CHECKSUMS.txt` file for all data using `checksums(..., write = TRUE)`
 
 ### Distributing your module
 
-- [ ] where will your module code/data be hosted?
+- [ ] where will your module code/data be hosted? Currently Google Drive and Dropbox appear to be easy places which can be private or public, and can now be easily accessed with `googledrive` and `rdrop2` packages
 - [ ] test `downloadModule` and `downloadData` from a temp dir to ensure your module can be downloaded correctly by others
 
 ## Strategies for module development
@@ -143,17 +150,17 @@ Since modules will often have to run many, many times because of replication, th
 - [ ] Always write fast code. This likely means using `data.table` (usually fastest) or `dplyr` (not quite as fast) for data and data wrangling. 
 
     - Avoid `data.frame` if possible. 
-    - Matrices and vectors are fast. 
+    - Matrices and vectors are generalyl fastest, if they provide the necessary features. 
     - Avoid loops.
     
-- [ ] Use `memoise` or `archivist` package to cache functions for speed. We will soon be pushing out ways and examples to do this easily for functions within a module.
+- [ ] Use `memoise` or `reproducible` package to Cache functions for speed. 
 - [ ] For computationally intensive functions, consider writing them in C++, via the `Rcpp` package.
 - [ ] For large (out of RAM) situations, use `ff` or `bigMemory`. Sometimes, these can be done seamlessly inside functions using the `getOption("spades.lowMemory")`, where two alternatives a provided, one "in Memory" the other "on disk". See "if (lowMemory)" code block about 20 lines from start of `spread` function for one way to do this with `ff`.
 
 #### Other best practices
 
 - [ ] Don't write modules that depend internally on other modules. Instead, pass data via the `inputObjects` and `outputObjects` in the metadata. This means avoid scheduling one event in module A from module B, if possible.
-- [ ] Use existing modules from the SpaDES-Modules repository (https://github.com/PredictiveEcology/SpaDES-modules) using `downloadModule()`.
+- [ ] Use and push publicly sharable modules from and to the `SpaDES-Modules` repository (https://github.com/PredictiveEcology/SpaDES-modules) using `downloadModule()` or via pull request.
 
 #### Types of modules
 
@@ -217,4 +224,4 @@ This is an evolving list of types of modules that would be useful to have in thi
   - quality scanning - e.g., from external databases
   
 
-Current modules on the SpaDES-modules repository (see above) include simple versions of dynamic forecasting (Forest Succession, fireSpreadLcc, forestAge), GIS (cropReprojectLccAge), translators (LccToBeaconsReclassify), 
+Current modules on the `SpaDES-Modules` repository (see above) include simple versions of dynamic forecasting (Forest Succession, fireSpreadLcc, forestAge), GIS (cropReprojectLccAge), translators (LccToBeaconsReclassify), 
