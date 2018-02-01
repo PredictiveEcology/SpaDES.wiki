@@ -1,9 +1,3 @@
-We are currently working on 3 types of workshops:
-
-- **Intro** - 1.5 hours - This is a high level intro for scientists, managers, policy makers, decision makers
-- **Advanced Intro** - 4.5 hours - This is intended to dive a little bit into the code, to allow people to run other models from other people, and allow them to change parameters.
-- **Developers** - 3 days - This 3 days workshop starts with the *Intro* and *Advanced Intro* above in the first day, and continues much deeper for developers of models. That means that if somebody who is interested in developing, but has already a good grasp on what `SpaDES` does and the higher level concepts. The minimum requirement to actually dive into coding models in R with SpaDES.
-    
 
 ## [Upcoming workshop](http://spades-workshops.predictiveecology.org)
 
@@ -17,7 +11,7 @@ We have organized a set of sessions, back to back, starting from the most “gen
 
 - **Advanced Intro** - 4.5 hours – **11 am Feb 7** - This is intended to dive a little bit into the code, to allow people to run other models from other people, and allow them to change parameters.
 
-**Developers** - 3 days – **Feb 7 to Feb 9** - This 3 days workshop starts with the **Intro** and **Advanced Intro** above in the first day, and continues much deeper for developers of models. That means that if somebody who is interested in developing, but has already a good grasp on what SpaDES does and the higher level concepts, they can join in day 2. 
+- **Developers** - 3 days – **Feb 7 to Feb 9** - This 3 days workshop starts with the **Intro** and **Advanced Intro** above in the first day, and continues much deeper for developers of models. That means that if somebody who is interested in developing, but has already a good grasp on what SpaDES does and the higher level concepts, they can join in day 2. 
 
 
 **Location**
