@@ -8,6 +8,9 @@
 1. Update package versions and install the `SpaDES` package via CRAN:
 
     ```r
+    # Restart your R session so it is clear
+    # Ctrl-shift-F10 if you are in Rstudio #
+    
     # If you have any of our packages or their dependencies, please update them first
     # Get latest versions of key SpaDES packages from CRAN
     dependencies <- tools::package_dependencies("SpaDES", recursive = TRUE)
