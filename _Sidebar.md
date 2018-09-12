@@ -3,7 +3,7 @@
 - [SpaDES home page](http://spades.predictiveecology.org)
 - [SpaDES modules repository](https://github.com/PredictiveEcology/SpaDES-modules)
 - [SpaDES wiki](Home)
-- [Current modules (in development and in use)](https://github.com/PredictiveEcology/SpaDES-modules/wiki/Current-modules-in-development)
+- [Known modules (existing or in development)](https://github.com/PredictiveEcology/SpaDES-modules/wiki/Current-modules-in-development)
 
 #### Working with `SpaDES`
 
