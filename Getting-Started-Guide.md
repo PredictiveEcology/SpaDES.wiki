@@ -8,25 +8,22 @@
 1. Update package versions and install the `SpaDES` package via CRAN:
 
     ```r
-    # Restart your R session so it is clear
-    # Ctrl-shift-F10 if you are in Rstudio #
+    # Restart your R session so it is clear (Ctrl-Shift-F10 in Rstudio)
     
     # If you have any of our packages or their dependencies, please update them first
     # Get latest versions of key SpaDES packages from CRAN
-    dependencies <- tools::package_dependencies("SpaDES", recursive = TRUE)
+    deps <- tools::package_dependencies("SpaDES", recursive = TRUE)
+    update.packages(oldPkgs = unlist(deps), ask = FALSE) 
     
-    # Update any versions of the dependencies of those packages
-    update.packages(oldPkgs = unlist(dependencies), ask = FALSE) 
-    
-    # install the latest version of the SpaDES packages
-    install.packages("SpaDES") 
+    # install the latest version of the SpaDES packages, including "Suggested"
+    install.packages("SpaDES", dependencies = TRUE) 
     ```
 
     Since `SpaDES` is still a package in the early stages of maturity, the development branch on GitHub may contain useful bug fixes that are not in the CRAN version. To install this development version:
 
     ```r
     library("devtools")
-    install_github("PredictiveEcology/SpaDES", ref = "development")
+    install_github("PredictiveEcology/SpaDES@development")
     ```
     
 2. Using the instructions above, `devtools::install_github()` will automatically try to install the optional `fastshp` package. This additional package requires OS development tools (*e.g.*, [Rtools](https://cran.r-project.org/bin/windows/Rtools/) for Windows). If the above installation doesn't work for you, be sure to install the necessary development tools before reinstalling the package.
