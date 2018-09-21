@@ -1,9 +1,39 @@
 # Prerequisites
+To run development modules etc., users will need to have pre-installed R, Rstudio and SpaDES.
 
-1. Install [R (version >=3.3.3)](https://cran.rstudio.com/).
-2. (optional) Install [Rstudio](http://www.rstudio.com/products/rstudio/download).
+##  Install R
 
-# Installation
+### Windows
+
+1. Download and run the R installer from https://cran.r-project.org/bin/windows/base/R-3.5.1-win.exe
+2. Download and install the latest Rtools from http://cran.r-project.org/bin/windows/Rtools/ 
+
+### macOS
+
+1. Download and run the R installer from https://cran.r-project.org/bin/macosx/R-3.5.1.pkg 
+2. Install Xcode commandline tools from the terminal:
+
+    ```bash
+    xcode-select install
+    ```
+
+3. Install homebrew from the terminal (instructions at <https://brew.sh/>)
+4. Install GDAL and other spatial packages (instructions at <http://www.alexchubaty.com/post/2016-12-13-using-latest-gdal-macos/>)
+5. Install OpenMP support for data.table:
+
+    ```bash
+    brew update && brew install llvm
+    ```
+
+### Linux
+
+Install R (`r-base`) and various dependency packages via `apt` or `yum` depending on your distribution.
+
+## Install Rstudio
+
+Download and run the installer for your operating system from <https://www.rstudio.com/products/rstudio/download/#download>.
+
+## Install `SpaDES` and other packages
 
 1. Update package versions and install the `SpaDES` package via CRAN:
 
