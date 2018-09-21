@@ -6,12 +6,12 @@ To run development modules etc., users will need to have installed R, Rstudio an
 
 ### Windows
 
-1. Download and run the R installer from https://cran.r-project.org/bin/windows/base/R-3.5.1-win.exe
-2. Download and install the latest Rtools from http://cran.r-project.org/bin/windows/Rtools/ 
+1. Download and run the R installer from <https://cran.r-project.org/bin/windows/base>.
+2. Download and install the latest Rtools from <http://cran.r-project.org/bin/windows/Rtools/>.
 
 ### macOS
 
-1. Download and run the R installer from https://cran.r-project.org/bin/macosx/R-3.5.1.pkg 
+1. Download and run the R installer from <https://cran.r-project.org/bin/macosx>.
 2. Install Xcode commandline tools from the terminal:
 
     ```bash
