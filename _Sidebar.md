@@ -23,7 +23,7 @@
 
 #### Completed projects
 
-- [Wolves recolonizing the Italian Alps](http://htmlpreview.github.io/?https://github.com/PredictiveEcology/SpaDES-modules/blob/master/modules/wolfAlps/wolfAlps.html) - This is a rewrite in `SpaDES` of Marucco & McIntire 2010.
+- [Wolves recolonizing the Italian Alps](https://htmlpreview.github.io/?https://github.com/PredictiveEcology/wolfAlps/blob/master/wolfAlps.html) - This is a rewrite in `SpaDES` of Marucco & McIntire 2010.
 
 #### Demonstration apps
 
