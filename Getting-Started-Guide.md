@@ -1,5 +1,6 @@
 # Prerequisites
-To run development modules etc., users will need to have pre-installed R, Rstudio and SpaDES.
+
+To run development modules etc., users will need to have installed R, Rstudio and `SpaDES`.
 
 ##  Install R
 
