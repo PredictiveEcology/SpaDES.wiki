@@ -25,6 +25,18 @@ To run development modules etc., users will need to have installed R, Rstudio an
     ```bash
     brew update && brew install llvm
     ```
+6. Install GLPK (needed for full `igraph` functionality; used with `SpaDES.core::moduleGraph`):
+
+    ```bash
+    brew install glpk
+    ```
+
+    Then, reinstall `igraph` from source so it is compiled with GLPK:
+
+    ```r
+    install.packages("igraph", type = "source")
+    ```
+
 
 ### Linux
 
