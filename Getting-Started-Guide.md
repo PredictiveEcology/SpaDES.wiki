@@ -67,6 +67,7 @@ Download and run the installer for your operating system from <https://www.rstud
     ```r
     library("devtools")
     install_github("PredictiveEcology/SpaDES@development")
+    install_github("PredictiveEcology/SpaDES.shiny@development") ## optional
     ```
     
 2. Using the instructions above, `devtools::install_github()` will automatically try to install the optional `fastshp` package. This additional package requires OS development tools (*e.g.*, [Rtools](https://cran.r-project.org/bin/windows/Rtools/) for Windows). If the above installation doesn't work for you, be sure to install the necessary development tools before reinstalling the package.
