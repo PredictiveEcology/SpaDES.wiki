@@ -164,7 +164,7 @@ myinputPaths <- getPaths()$inputPath
 - [ ] are all event types defined in doEvent?
 - [ ] use `function(sim)` to access event functions from within a module: functions calls are correctly namespaced (i.e., it looks first inside the functions built in the module)
 - [ ] use `sim$object` to access and make "global" data objects, shared among events and modules
-- [ ] use `sim$<moduleName>$object to access and make module-specific functions, not intended to be shared with other modules
+- [ ] use `mod$object` to access and make module-specific functions, not intended to be shared with other modules
 - [ ] use *e.g.*, `sim[[globals(sim)$objectName]]` to access variable-named objects
 
 ### Documentation
