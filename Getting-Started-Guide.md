@@ -1,32 +1,73 @@
 # Prerequisites
 
-1. Install [R (version >=3.3.3)](https://cran.rstudio.com/).
-2. (optional) Install [Rstudio](http://www.rstudio.com/products/rstudio/download).
+To run development modules etc., users will need to have installed R, Rstudio and `SpaDES`.
 
-# Installation
+##  Install R
+
+### Windows
+
+1. Download and run the R installer from <https://cran.r-project.org/bin/windows/base>.
+2. Download and install the latest Rtools (as administrator!) from <http://cran.r-project.org/bin/windows/Rtools/>. Be sure to check the "add rtools to PATH" option during installation.
+
+### macOS
+
+1. Download and run the R installer from <https://cran.r-project.org/bin/macosx>.
+2. Install Xcode commandline tools from the terminal:
+
+    ```bash
+    xcode-select install
+    ```
+
+3. Install homebrew from the terminal (instructions at <https://brew.sh/>)
+4. Install GDAL and other spatial packages (instructions at <http://www.alexchubaty.com/post/2016-12-13-using-latest-gdal-macos/>)
+5. Install OpenMP support for data.table:
+
+    ```bash
+    brew update && brew install llvm
+    ```
+6. Install GLPK (needed for full `igraph` functionality; used with `SpaDES.core::moduleGraph`):
+
+    ```bash
+    brew install glpk
+    ```
+
+    Then, reinstall `igraph` from source so it is compiled with GLPK:
+
+    ```r
+    install.packages("igraph", type = "source")
+    ```
+
+
+### Linux
+
+Install R (`r-base`) and various dependency packages via `apt` or `yum` depending on your distribution.
+
+## Install Rstudio
+
+Download and run the installer for your operating system from <https://www.rstudio.com/products/rstudio/download/#download>.
+
+## Install `SpaDES` and other packages
 
 1. Update package versions and install the `SpaDES` package via CRAN:
 
     ```r
-    # Restart your R session so it is clear
-    # Ctrl-shift-F10 if you are in Rstudio #
+    # Restart your R session so it is clear (Ctrl-Shift-F10 in Rstudio)
     
     # If you have any of our packages or their dependencies, please update them first
     # Get latest versions of key SpaDES packages from CRAN
-    dependencies <- tools::package_dependencies("SpaDES", recursive = TRUE)
+    deps <- tools::package_dependencies("SpaDES", recursive = TRUE)
+    update.packages(oldPkgs = unlist(deps), ask = FALSE) 
     
-    # Update any versions of the dependencies of those packages
-    update.packages(oldPkgs = unlist(dependencies), ask = FALSE) 
-    
-    # install the latest version of the SpaDES packages
-    install.packages("SpaDES") 
+    # install the latest version of the SpaDES packages, including "Suggested"
+    install.packages("SpaDES", dependencies = TRUE) 
     ```
 
     Since `SpaDES` is still a package in the early stages of maturity, the development branch on GitHub may contain useful bug fixes that are not in the CRAN version. To install this development version:
 
     ```r
     library("devtools")
-    install_github("PredictiveEcology/SpaDES", ref = "development")
+    install_github("PredictiveEcology/SpaDES@development")
+    install_github("PredictiveEcology/SpaDES.shiny@development") ## optional
     ```
     
 2. Using the instructions above, `devtools::install_github()` will automatically try to install the optional `fastshp` package. This additional package requires OS development tools (*e.g.*, [Rtools](https://cran.r-project.org/bin/windows/Rtools/) for Windows). If the above installation doesn't work for you, be sure to install the necessary development tools before reinstalling the package.
@@ -123,7 +164,7 @@ myinputPaths <- getPaths()$inputPath
 - [ ] are all event types defined in doEvent?
 - [ ] use `function(sim)` to access event functions from within a module: functions calls are correctly namespaced (i.e., it looks first inside the functions built in the module)
 - [ ] use `sim$object` to access and make "global" data objects, shared among events and modules
-- [ ] use `sim$<moduleName>$object to access and make module-specific functions, not intended to be shared with other modules
+- [ ] use `mod$object` to access and make module-specific functions, not intended to be shared with other modules
 - [ ] use *e.g.*, `sim[[globals(sim)$objectName]]` to access variable-named objects
 
 ### Documentation
