@@ -12,7 +12,7 @@
 - [SpaDES 4 dummies](https://github.com/CeresBarros/SpaDES4Dummies)
 - [Try me!](https://github.com/PredictiveEcology/SpaDES-modules/blob/master/modules/LCC2005/LCC2005.Rmd)
 - [Debugging](Debugging)
-- [Caching](https://cran.r-project.org/web/packages/SpaDES/vignettes/iii-cache.html)
+- [Caching](https://cran.r-project.org/web/packages/SpaDES.core/vignettes/iii-cache.html)
 - [Frequently asked questions](FAQs)
 - [SpaDES Users Group](https://groups.google.com/d/forum/spades-users)
 
