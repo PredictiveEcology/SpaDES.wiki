@@ -19,7 +19,7 @@ To run development modules etc., users will need to have installed R, Rstudio an
     ```
 
 3. Install homebrew from the terminal (instructions at <https://brew.sh/>)
-4. Install GDAL and other spatial packages (instructions at <http://www.alexchubaty.com/post/2016-12-13-using-latest-gdal-macos/>)
+4. Install GDAL and other spatial packages (instructions at <https://www.alexchubaty.com/post/2016-12-13-using-latest-gdal-macos/>)
 5. Install OpenMP support for data.table:
 
     ```bash
