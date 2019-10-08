@@ -40,7 +40,56 @@ To run development modules etc., users will need to have installed R, Rstudio an
 
 ### Linux
 
-Install R (`r-base`) and various dependency packages via `apt` or `yum` depending on your distribution.
+Install via `apt` or `yum` depending on your distribution.
+Instructions for Ubuntu 18.04 LTS are shown below.
+
+1. Install R and its development libraries:
+
+    ```r
+    sudo apt install r-base r-base-dev
+    ```
+
+2. Install java and configure R to use it:
+
+    ```r
+    sudo apt build-dep -y r-cran-rjava
+    sudo R CMD javareconf
+    ```
+
+3. Install dependencies for spatial and other packages:
+
+    ```r
+    sudo apt build-dep -y r-cran-tkrplot
+
+    sudo apt-get install -y \
+      ccache \
+      gdal-bin \
+      git \
+      libcairo2-dev \
+      libcurl4-gnutls-dev \
+      libgdal-dev \
+      libgeos-dev \
+      libgit2-dev \
+      libgmp-dev \
+      libjq-dev \
+      libmagick++-dev \
+      libproj-dev \
+      libprotobuf-dev \
+      libprotoc-dev \
+      libssh2-1-dev \
+      libssl-dev \
+      libudunits2-dev \
+      libv8-dev \
+      libxml2-dev \
+      libxt-dev \
+      pandoc \
+      pandoc-citeproc \
+      protobuf-compiler \
+      python-gdal \
+      python3-gdal \
+      curl \
+      r-cran-littler
+    ```
 
 ## Install Rstudio
 
