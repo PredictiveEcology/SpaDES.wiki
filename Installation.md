@@ -62,7 +62,7 @@ Download and run the installer for your operating system from <https://www.rstud
     install.packages("SpaDES", dependencies = TRUE) 
     ```
 
-    Since `SpaDES` is still a package in the early stages of maturity, the development branch on GitHub may contain useful bug fixes that are not in the CRAN version. To install this development version:
+    The development branch on GitHub may contain useful bug fixes that are not in the CRAN version. To install this development version:
 
     ```r
     library("devtools")
