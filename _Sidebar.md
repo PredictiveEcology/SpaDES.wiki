@@ -28,10 +28,10 @@
 
 #### Demonstration apps
 
-[**LandWeb Demonstration App**](http://landweb.predictiveecology.org/Demo/)
+- [**LandWeb Demonstration App**](http://landweb.predictiveecology.org/Demo/)
 
 #### [SpaDES-Workshops]
 
-**[Upcoming workshops](SpaDES-Workshops#upcoming-workshops)**
+- [**Upcoming workshops**](SpaDES-Workshops#upcoming-workshops)
 
 
