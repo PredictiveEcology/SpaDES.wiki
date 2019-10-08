@@ -7,8 +7,9 @@
 
 #### Working with `SpaDES`
 
-- [Help and package vignettes](Help-Vignettes)
+- [Installation](Installation)
 - [Getting started](Getting-Started-Guide)
+- [Help and package vignettes](Help-Vignettes)
 - [SpaDES 4 dummies](https://github.com/CeresBarros/SpaDES4Dummies)
 - [Try me!](https://github.com/PredictiveEcology/SpaDES-modules/blob/master/modules/LCC2005/LCC2005.Rmd)
 - [Debugging](Debugging)
