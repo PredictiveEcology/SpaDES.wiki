@@ -37,7 +37,6 @@ To run development modules etc., users will need to have installed R, Rstudio an
     install.packages("igraph", type = "source")
     ```
 
-
 ### Linux
 
 Install via `apt` or `yum` depending on your distribution.
