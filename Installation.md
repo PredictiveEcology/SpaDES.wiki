@@ -15,7 +15,7 @@ To run development modules etc., users will need to have installed R, Rstudio an
 2. Install Xcode commandline tools from the terminal:
 
     ```bash
-    xcode-select install
+    xcode-select --install
     ```
 
 3. Install homebrew from the terminal (instructions at <https://brew.sh/>)
