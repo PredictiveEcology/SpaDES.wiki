@@ -12,7 +12,7 @@ The following package vignettes are intended to be read in sequence, and follow 
 
 To view available vignettes use `browseVignettes(package="SpaDES")` or select from the links below:
 
-1. [Introduction](http://spades-core.predictiveecology.org/articles/i-introduction.html)
-2. [Building modules](http://spades-core.predictiveecology.org/articles/ii-modules.html)
-3. [Plotting](http://quickplot.predictiveecology.org/articles/iii-plotting.html)
-4. [Caching](http://spades.predictiveecology.org/articles/iii-cache.html)
+1. [Introduction](https://spades-core.predictiveecology.org/articles/i-introduction.html)
+2. [Building modules](https://spades-core.predictiveecology.org/articles/ii-modules.html)
+3. [Plotting](https://quickplot.predictiveecology.org/articles/iii-plotting.html)
+4. [Caching](https://spades.predictiveecology.org/articles/iii-cache.html)
