@@ -1,7 +1,7 @@
 ## Debugging with `SpaDES`
 
-**Eliot J. B. McIntire**
-*October 14, 2016*
+**Eliot J. B. McIntire** and **Alex M. Chubaty**
+*Updated October 5, 2020*
 
 Debugging in R and `SpaDES` can work in several ways.
 These include the core of R and RStudio tools, as well as several options that are `SpaDES` specific.
@@ -71,3 +71,5 @@ spades(mySim, debug = "wolfAlps")
 #  s for step into a function
 #  Enter for repeat previous keyboard shortcut
 ```
+
+See also <https://spades-core.predictiveecology.org/reference/spades.html#debug> for additional `debug` options and how to log simulation outputs to file.
