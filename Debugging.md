@@ -17,6 +17,7 @@ See `?browser` for more on this.
 This allows the user to enter directly into the module code as it is running.
 After inserting a `browser()` call, remember to save the R script and rerun the `simInit( )` call so that R knows about the `browser()` call that has been added.
 
+See also `?SpaDES.core::restartSpades` for speeding up this type of debugging.
 
 ### Simulation debugging using the `debug` argument
 
