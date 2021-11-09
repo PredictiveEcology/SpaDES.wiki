@@ -100,11 +100,11 @@ Use the [`SpaDES.install`](https://github.com/PredictiveEcology/SpaDES.install) 
 
     ```r
     # Restart your R session so it is clear (Ctrl-Shift-F10 in Rstudio)
-    userRlib = "~/tempRPackages/4.1" # important to specify version here ... things may not work as expected below if omitted
+    userRlib = paste0("~/tempRPackages/", substr(getRversion(), 1, 3)) # specify version here ... things may not work as expected below if omitted
     if (!dir.exists(userRlib)) dir.create(userRlib, recursive = TRUE)
     .libPaths(userRlib)
     if (!require("Require")) {install.packages("Require"); library(Require)}
-    Require("PredictiveEcology/SpaDES.install (>= 0.0.5.9002)", dependencies = FALSE) # install/load this package
+    Require("PredictiveEcology/SpaDES.install (>= 0.0.5.9007)", dependencies = NA) # install/load this package
     installSpaDES()
     modulePath = "modules"
     makeSureAllPackagesInstalled(modulePath)
