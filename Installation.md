@@ -100,7 +100,11 @@ Use the [`SpaDES.install`](https://github.com/PredictiveEcology/SpaDES.install) 
 
 ```r
 if (!require("Require", quietly = TRUE)) {
-  install.packages("Require")
+  # install.packages("Require")
+
+  ## use development version from GitHub
+  install.packages("remotes")
+  remotes::install_github("PredictiveEcology/Require@development")
   library(Require)
 }
 
