@@ -99,13 +99,16 @@ Download and run the installer for your operating system from <https://www.rstud
 Use the [`SpaDES.install`](https://github.com/PredictiveEcology/SpaDES.install) package. Copied here, without instructions: 
 
     ```r
-    # Restart your R session so it is clear (Ctrl-Shift-F10 in Rstudio)
-    userRlib = paste0("~/tempRPackages/", substr(getRversion(), 1, 3)) # specify version here ... things may not work as expected below if omitted
-    if (!dir.exists(userRlib)) dir.create(userRlib, recursive = TRUE)
-    .libPaths(userRlib)
-    if (!require("Require")) {install.packages("Require"); library(Require)}
-    Require("PredictiveEcology/SpaDES.install (>= 0.0.5.9007)", dependencies = NA) # install/load this package
-    installSpaDES()
-    modulePath = "modules"
+    if (!require("Require", quietly = TRUE)) {
+      install.packages("Require")
+      library(Require)
+    }
+    
+    Require("PredictiveEcology/SpaDES.install@development")
+    
+    installSpaDES() ## will install to your default librayr path; see .libPaths()
+
+    ## adjust this as needed
+    modulePath <- "modules"
     makeSureAllPackagesInstalled(modulePath)
     ```
