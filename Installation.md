@@ -96,11 +96,11 @@ Download and run the installer for your operating system from <https://www.rstud
 
 ## Install `SpaDES` and other packages
 
-Use the [`SpaDES.install`](https://github.com/PredictiveEcology/SpaDES.install) package. Copied here, without instructions: 
+Use the [`SpaDES.install`](https://github.com/PredictiveEcology/SpaDES.install) package.
 
 ```r
 if (!require("Require", quietly = TRUE)) {
-  # install.packages("Require")
+  # install.packages("Require") ## current CRAN version errors; devel version warns but doesn't fail
 
   ## use development version from GitHub
   install.packages("remotes")
