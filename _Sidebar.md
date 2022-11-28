@@ -14,6 +14,7 @@
 - [Try me!](https://github.com/PredictiveEcology/SpaDES-modules/blob/master/modules/LCC2005/LCC2005.Rmd)
 - [Debugging](Debugging)
 - [Caching](https://cran.r-project.org/web/packages/SpaDES.core/vignettes/iii-cache.html)
+- [Alternate cache backends](Using-alternate-database-backends-for-Cache)
 - [Frequently asked questions](FAQs)
 - [SpaDES Users Group](https://groups.google.com/d/forum/spades-users)
 
