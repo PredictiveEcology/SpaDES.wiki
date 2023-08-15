@@ -6,8 +6,8 @@ To run development modules etc., users will need to have installed R, Rstudio an
 
 ### Windows
 
-1. Download and run the R installer (as administrator!) from <https://cran.r-project.org/bin/windows/base>.
-2. Download and install the latest **Rtools** (as administrator!) from <http://cran.r-project.org/bin/windows/Rtools/>. Be sure to check the "add rtools to PATH" option during installation if necessary (Rtools v4.0).
+1. Download and run the [R installer](https://cran.r-project.org/bin/windows/base) (as administrator!).
+2. Download and install the latest [**Rtools**](http://cran.r-project.org/bin/windows/Rtools/) (as administrator!). Be sure to check the "add rtools to PATH" option during installation if necessary (Rtools v4.0).
 
 ### macOS
 
